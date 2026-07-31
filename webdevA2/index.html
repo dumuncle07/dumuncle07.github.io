@@ -1,0 +1,595 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Taiwan_Landing_page</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="main.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <h1>Discover Taiwan</h1>
+        <nav>
+            <button id="ham-menu">hamburger</button>
+            <button id="darkModeBtn">🌙</button>
+
+            <ul id="nav-menu">
+                <li><button id="homeBtn">Home</button></li>
+                <li><button id="historyBtn">History</button></li>
+                <li><button id="attractionBtn">Attractions</button></li>
+                <li><button id="quizBtn">Quiz</button></li>
+                <li><button id="gameBtn">Mini Game</button></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Home -->
+        <section id="home-page" class="page">
+            <h2>Welcome to Taiwan</h2>
+
+            <img src="images/taiwan_landscape.jpg" alt="Taiwan Landscape">
+            <!-- https://www.vietjetair.com/en/destinations/experience/whats-special-about-taiwan-spring-where-should-you-go-and-what-should-you-pay-attention-to -->
+
+            <p>
+                Taiwan is an island nation in East Asia known for
+                its rich culture, delicious food, beautiful mountains,
+                and modern cities.
+            </p>
+
+            <div class="facts-container">
+                <div class="fact-card">
+                    <h3>Capital</h3>
+                    <p>Taipei</p>
+                </div>
+
+                <div class="fact-card">
+                    <h3>Population</h3>
+                    <p>About 23 million</p>
+                </div>
+
+                <div class="fact-card">
+                    <h3>Language</h3>
+                    <p>Mandarin Chinese</p>
+                </div>
+            </div>
+            <div>
+                <button id="exploreBtn">Start Exploring -></button>
+            </div>
+        </section>
+
+        <!-- HISTORY PAGE -->
+        <section id="history-page" class="page">
+
+            <h2>History of Taiwan</h2>
+
+            <p class="history-intro">
+                Taiwan has a rich and fascinating history shaped by different cultures,
+                foreign rule, and rapid modern development. Explore the key events that
+                helped shape Taiwan into the place it is today.
+            </p>
+
+            <div class="history-card">
+
+                <img src="images/fort_zeelandia.jpg" alt="Fort Zeelandia">
+                <!-- https://en.wikipedia.org/wiki/Fort_Zeelandia_%28Taiwan%29 -->
+
+                <div class="history-text">
+
+                    <h3>1624 -> Dutch Colonisation</h3>
+
+                    <p>
+                        The Dutch East India Company established trading ports in
+                        southern Taiwan and built Fort Zeelandia. Their rule introduced
+                        Western trade and attracted settlers from China.
+                    </p>
+
+                    <button class="history-btn">Did You Know?</button>
+
+                    <div class="history-info hidden">
+                        <p>
+                            💡 Fort Zeelandia still stands today in Tainan and is one of
+                            Taiwan's most famous historical landmarks.
+                        </p>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="history-card">
+
+                <img src="images/qing_dynasty.jpg" alt="Qing Dynasty">
+                <!-- https://en.wikipedia.org/wiki/Taiwan_under_Qing_rule#/media/File:Flag_of_China_(1889%E2%80%931912).svg -->
+
+                <div class="history-text">
+
+                    <h3>1683 -> Qing Dynasty</h3>
+
+                    <p>
+                        Taiwan became part of the Qing Empire after Zheng Chenggong's
+                        descendants were defeated. Large numbers of Han Chinese settled
+                        in Taiwan, developing farming and trade.
+                    </p>
+
+                    <button class="history-btn">Did You Know?</button>
+
+                    <div class="history-info hidden">
+                        <p>
+                            💡 During Qing rule, Taiwan's population grew rapidly due to
+                            immigration from Fujian and Guangdong.
+                        </p>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="history-card">
+
+                <img src="images/japanese_rule.jpg" alt="Japanese Rule">
+
+                <div class="history-text">
+
+                    <h3>1895 -> Japanese Rule</h3>
+
+                    <p>
+                        After the First Sino-Japanese War, Taiwan came under Japanese
+                        rule for 50 years. Japan modernised Taiwan by building schools,
+                        railways, hospitals and roads.
+                    </p>
+
+                    <button class="history-btn">Did You Know?</button>
+
+                    <div class="history-info hidden">
+                        <p>
+                            💡 Many railway lines that are still used today were first
+                            built during the Japanese colonial period.
+                        </p>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="history-card">
+
+                <img src="images/ww2_taiwan.jpg" alt="End of World War II">
+
+                <div class="history-text">
+
+                    <h3>1945 -> End of World War II</h3>
+
+                    <p>
+                        After Japan surrendered in World War II, Taiwan was placed
+                        under the administration of the Republic of China, marking the
+                        end of Japanese rule.
+                    </p>
+
+                    <button class="history-btn">Did You Know?</button>
+
+                    <div class="history-info hidden">
+                        <p>
+                            💡 The political situation after 1945 greatly influenced
+                            Taiwan's modern history.
+                        </p>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="history-card">
+
+                <img src="images/taipei_today.jpg" alt="Modern Taiwan">
+
+                <div class="history-text">
+
+                    <h3>Today -> Modern Taiwan</h3>
+
+                    <p>
+                        Taiwan is known for its advanced technology industry, vibrant
+                        cities, delicious food, democratic government and beautiful
+                        natural scenery that attracts millions of visitors every year.
+                    </p>
+
+                    <button class="history-btn">Did You Know?</button>
+
+                    <div class="history-info hidden">
+                        <p>
+                            💡 Taiwan is home to TSMC, one of the world's leading
+                            semiconductor manufacturers.
+                        </p>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+        <!-- ATTRACTIONS PAGE -->
+        <section id="attraction-page" class="page">
+            <h2>Famous Attractions</h2>
+
+            <div class="attraction-container">
+
+                <article class="attraction-card">
+
+                    <img src="images/taipei101.jpg" alt="Taipei 101">
+
+                    <h3>Taipei 101</h3>
+
+                    <p>
+                        One of the tallest skyscrapers in the world.
+                    </p>
+
+                    <button class="learn-more-btn">
+                        Learn More
+                    </button>
+
+                    <div class="more-info hidden">
+
+                        <h4>📍 Location</h4>
+                        <p>Xinyi District, Taipei City</p>
+
+                        <h4>⭐ Why Visit?</h4>
+                        <p>
+                            Taipei 101 was once the world's tallest building. Visitors can enjoy
+                            panoramic views from its observation deck and shop in the luxury mall below.
+                        </p>
+
+                        <h4>🍜 Famous Foods Nearby</h4>
+                        <ul>
+                            <li>Xiao Long Bao (Soup Dumplings)</li>
+                            <li>Beef Noodle Soup</li>
+                            <li>Bubble Tea</li>
+                            <li>Scallion Pancakes</li>
+                        </ul>
+
+                        <h4>🚇 Getting There</h4>
+                        <p>
+                            Take the Taipei MRT to Taipei 101/World Trade Center Station.
+                        </p>
+
+                        <h4>💡 Fun Fact</h4>
+                        <p>
+                            Taipei 101 has one of the world's largest tuned mass dampers that helps
+                            reduce swaying during earthquakes and strong winds.
+                        </p>
+
+                    </div>
+
+                </article>
+
+                <article class="attraction-card">
+
+                    <img src="images/jiufen.jpg" alt="Jiufen Old Street">
+
+                    <h3>Jiufen Old Street</h3>
+
+                    <p>
+                        A charming mountain town famous for its traditional streets,
+                        teahouses, lanterns, and local street food.
+                    </p>
+
+                    <button class="learn-more-btn">
+                        Learn More
+                    </button>
+
+                    <div class="more-info hidden">
+
+                        <h4>📍 Location</h4>
+                        <p>Ruifang District, New Taipei City</p>
+
+                        <h4>⭐ Why Visit?</h4>
+                        <p>
+                            Jiufen is famous for its lantern-lit streets, traditional teahouses,
+                            mountain scenery, and nostalgic atmosphere.
+                        </p>
+
+                        <h4>🍡 Must-Try Foods</h4>
+                        <ul>
+                            <li>Taro Balls</li>
+                            <li>Peanut Ice Cream Roll</li>
+                            <li>Fish Ball Soup</li>
+                            <li>Herbal Rice Cake</li>
+                        </ul>
+
+                        <h4>🛍️ Souvenirs</h4>
+                        <p>
+                            Taiwanese tea, handmade crafts, local snacks and souvenirs.
+                        </p>
+
+                        <h4>💡 Fun Fact</h4>
+                        <p>
+                            Jiufen was once a prosperous gold mining town before becoming one of
+                            Taiwan's most famous tourist attractions.
+                        </p>
+
+                    </div>
+
+                </article>
+
+                <article class="attraction-card">
+
+                    <img src="images/sunmoonlake.jpg" alt="Sun Moon Lake">
+
+                    <h3>Sun Moon Lake</h3>
+
+                    <p>
+                        Taiwan's largest natural lake.
+                    </p>
+
+                    <button class="learn-more-btn">
+                        Learn More
+                    </button>
+
+                    <div class="more-info hidden">
+
+                        <h4>📍 Location</h4>
+                        <p>Nantou County</p>
+
+                        <h4>⭐ Why Visit?</h4>
+                        <p>
+                            Sun Moon Lake is Taiwan's largest natural lake and is surrounded by
+                            beautiful mountains, cycling paths and temples.
+                        </p>
+
+                        <h4>🍽️ Local Foods</h4>
+                        <ul>
+                            <li>President Fish</li>
+                            <li>Tea Eggs</li>
+                            <li>Assam Black Tea</li>
+                            <li>Bamboo Rice</li>
+                        </ul>
+
+                        <h4>🚴 Popular Activities</h4>
+                        <p>
+                            Cycling around the lake, boat cruises, cable car rides and hiking.
+                        </p>
+
+                        <h4>💡 Fun Fact</h4>
+                        <p>
+                            The eastern side of the lake resembles the shape of the Sun, while the
+                            western side resembles the Moon, giving the lake its unique name.
+                        </p>
+
+                    </div>
+
+                </article>
+
+            </div>
+        </section>
+
+        <!-- QUIZ PAGE -->
+        <section id="quiz-page" class="page">
+
+            <h2>Test Your Knowledge!</h2>
+
+            <p>
+                Answer the questions below to see how much you have learnt about Taiwan.
+            </p>
+
+            <div id="quiz-container">
+
+                <!-- Question 1 -->
+                <div class="question">
+                    <h3>1. What is the capital city of Taiwan?</h3>
+
+                    <label>
+                        <input type="radio" name="q1" value="Kaohsiung">
+                        Kaohsiung
+                    </label>
+
+                    <label>
+                        <input type="radio" name="q1" value="Taipei">
+                        Taipei
+                    </label>
+
+                    <label>
+                        <input type="radio" name="q1" value="Taichung">
+                        Taichung
+                    </label>
+                </div>
+
+                <!-- Question 2 -->
+                <div class="question">
+                    <h3>2. Which attraction is Taiwan's largest natural lake?</h3>
+
+                    <label>
+                        <input type="radio" name="q2" value="Taipei 101">
+                        Taipei 101
+                    </label>
+
+                    <label>
+                        <input type="radio" name="q2" value="Sun Moon Lake">
+                        Sun Moon Lake
+                    </label>
+
+                    <label>
+                        <input type="radio" name="q2" value="Jiufen Old Street">
+                        Jiufen Old Street
+                    </label>
+                </div>
+
+                <!-- Question 3 -->
+                <div class="question">
+                    <h3>3. Jiufen was once famous for what industry?</h3>
+
+                    <label>
+                        <input type="radio" name="q3" value="Gold Mining">
+                        Gold Mining
+                    </label>
+
+                    <label>
+                        <input type="radio" name="q3" value="Fishing">
+                        Fishing
+                    </label>
+
+                    <label>
+                        <input type="radio" name="q3" value="Farming">
+                        Farming
+                    </label>
+                </div>
+
+                <!-- Question 4 -->
+                <div class="question">
+                    <h3>4. What language is mainly spoken in Taiwan?</h3>
+
+                    <label>
+                        <input type="radio" name="q4" value="Japanese">
+                        Japanese
+                    </label>
+
+                    <label>
+                        <input type="radio" name="q4" value="Mandarin Chinese">
+                        Mandarin Chinese
+                    </label>
+
+                    <label>
+                        <input type="radio" name="q4" value="Korean">
+                        Korean
+                    </label>
+                </div>
+
+                <!-- Question 5 -->
+                <div class="question">
+                    <h3>5. Which building was once the tallest in the world?</h3>
+
+                    <label>
+                        <input type="radio" name="q5" value="Taipei 101">
+                        Taipei 101
+                    </label>
+
+                    <label>
+                        <input type="radio" name="q5" value="Taipei Arena">
+                        Taipei Arena
+                    </label>
+
+                    <label>
+                        <input type="radio" name="q5" value="National Palace Museum">
+                        National Palace Museum
+                    </label>
+                </div>
+
+                <button id="submitQuiz">
+                    Submit Quiz
+                </button>
+
+                <button id="resetQuiz">
+                    Reset Quiz
+                </button>
+
+                <h3 id="quiz-result">Results will be shown here</h3>
+
+            </div>
+
+        </section>
+
+        <section id="game-page" class="page">
+            <h2>🏮 Taiwan Night Market Challenge 🏮</h2>
+            <div id="game-container">
+
+                <div class="game-instructions">
+
+                    <h3>🎮 How to Play</h3>
+
+                    <p>
+                        Catch the Taiwanese foods before time runs out!
+                    </p>
+
+                    <div class="instruction-items">
+
+                        <div class="instruction-card good">
+                            🧋 Bubble Tea <br>
+                            +1 Point
+                        </div>
+
+                        <div class="instruction-card good">
+                            🍍 Pineapple Cake <br>
+                            +1 Point
+                        </div>
+
+                        <div class="instruction-card good">
+                            🍜 Beef Noodles <br>
+                            +1 Point
+                        </div>
+
+                        <div class="instruction-card bad">
+                            💣 Bomb <br>
+                            -1 Point
+                        </div>
+
+                    </div>
+
+                    <p class="controls">
+                        if on desktop, ⌨️ Use A / D or ⬅️ / ➡️ to Move
+                    </p>
+
+                    <p class="controls">
+                        if on mobile, ⌨️ Slide at game area or ⬅️ / ➡️ to Move
+                    </p>
+
+                </div>
+
+                <div class="templeRoof">
+
+                    🏮 🏮 🏮 🏮 🏮 🏮 🏮 🏮 🏮
+
+                </div>
+                <div id="gameArea">
+
+                    <div id="gameHUD">
+
+                        <span id="scoreText">
+                            🧋 Score: 0
+                        </span>
+
+                        <button id="startGameBtn">
+                            ▶ Start Game
+                        </button>
+
+                        <span id="timerText">
+                            ⏱ Time: 20
+                        </span>
+
+                    </div>
+
+                    <div id="bubbleTea"></div>
+                    <div id="pineappleCake"></div>
+                    <div id="beefNoodles"></div>
+                    <div id="bomb"></div>
+
+                    <div id="yum">😋</div>
+
+                </div>
+
+                <div id="mobileControls">
+                    <button id="leftBtn">⬅</button>
+                    <button id="rightBtn">➡</button>
+                </div>
+            </div>
+        </section>
+
+        <audio id="bgMusic" loop>
+            <source src="audio\music.mp3" type="audio/mpeg">
+        </audio>
+
+        <button id="musicBtn">🔇 Music</button>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Discover Taiwan</p>
+        <p>Made by Tan Li Hong</p>
+
+        <div class="qrcode">
+            <img src="images/qrcode_dumuncle07.github.io.jpg" alt="Website QR Code">
+        </div>
+    </footer>
+</body>
+
+</html>

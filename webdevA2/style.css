@@ -1,0 +1,944 @@
+/* RESET */
+/* Remove browser default margin and padding
+   so every browser starts with the same layout */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; /* Makes width/height include padding and border */
+}
+
+body {
+    font-family: Arial, sans-serif; /* Main font for readability */
+    line-height: 1.6; /* Improve spacing between lines */
+    background-color: #f5f7fa;
+    color: #333;
+}
+
+/* HEADER */
+/* Sticky navigation bar so users can
+   navigate the website without scrolling back up */
+header {
+    background: #003366;
+    color: white;
+    padding: 10px;
+    text-align: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+/* Display navigation buttons in one horizontal row */
+nav ul {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    list-style: none;
+}
+
+/* Smooth hover animation when users move
+   their mouse over navigation buttons */
+nav button {
+    border: none;
+    padding: 10px 18px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* Lift button slightly to provide visual feedback */
+nav button:hover {
+    background: #ffcc00;
+    transform: translateY(-2px);
+}
+
+/* Hidden on desktop.
+   Will only appear in mobile layout */
+#ham-menu {
+    display: none;
+}
+
+/* Class added by JavaScript to show
+   the navigation menu on small screens */
+.menuShow {
+    display: block;
+    text-align: center;
+}
+
+/* Floating dark mode button that stays
+   visible even while scrolling */
+#darkModeBtn {
+    position: fixed;
+
+    left: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+
+    z-index: 999;
+}
+
+/* MAIN CONTENT */
+/* Limit page width so text is easier to read
+   on very large monitors */
+main {
+    max-width: 1200px;
+    margin: auto;
+    padding: 20px;
+}
+
+/* Gives every page enough height
+   to fill most of the browser window */
+.page {
+    min-height: 70vh;
+}
+
+/* Hidden pages */
+/* Used by JavaScript to hide content */
+.hidden {
+    display: none;
+}
+
+/* HOME PAGE */
+/* Centre all homepage content */
+#home-page {
+    text-align: center;
+}
+
+/* Keep banner image responsive
+   without becoming too large */
+#home-page img {
+    width: 100%;
+    max-width: 800px;
+    border-radius: 15px;
+    margin: 20px 0;
+}
+
+/* Display information cards side by side.
+   Automatically wraps on smaller screens */
+.facts-container {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
+
+/* Small information cards with shadow
+   to create depth */
+.fact-card {
+    background: white;
+    width: 220px;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+
+    transition: 0.3s;
+}
+
+/* Slight animation when hovering over a card */
+.fact-card:hover {
+    transform: translateY(-5px);
+}
+
+/* Explore Button */
+/* Main call-to-action button that guides
+   users to begin exploring Taiwan */
+#exploreBtn {
+    margin-top: 30px;
+    padding: 12px 28px;
+    background: #003366;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* Colour change provides user feedback */
+#exploreBtn:hover {
+    background: #ffcc00;
+    color: #003366;
+    transform: translateY(-3px);
+}
+
+#exploreBtn:active {
+    transform: scale(0.97);
+}
+
+/* HISTORY */
+/* Display image beside text using Flexbox */
+.history-intro {
+    text-align: center;
+    max-width: 900px;
+    margin: 20px auto 40px;
+}
+
+/* Keep all history images the same size */
+.history-card {
+    display: flex;
+    gap: 25px;
+    align-items: center;
+
+    background: white;
+    border-radius: 15px;
+
+    padding: 20px;
+    margin: 30px 0;
+
+    box-shadow: 0 5px 15px rgba(0, 0, 0, .12);
+}
+
+/* Display image beside text using Flexbox */
+.history-card img {
+    width: 300px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.history-text {
+    flex: 1;
+}
+
+.history-text h3 {
+    margin-bottom: 10px;
+    color: #003366;
+}
+
+.history-btn {
+    margin-top: 15px;
+    padding: 10px 18px;
+    border: none;
+    border-radius: 8px;
+    background: #003366;
+    color: white;
+    cursor: pointer;
+}
+
+/* Hidden information revealed by JavaScript */
+.history-info {
+    margin-top: 15px;
+    background: #eef6ff;
+    padding: 15px;
+    border-left: 5px solid #003366;
+    border-radius: 8px;
+}
+
+/* ATTRACTIONS */
+/* Three-column grid layout for attraction cards */
+.attraction-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin-top: 20px;
+}
+
+/* Card style with shadow and rounded corners */
+.attraction-card {
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.15);
+
+    transition: 0.3s;
+}
+
+/* Slight zoom animation when hovering */
+.attraction-card:hover {
+    transform: scale(1.03);
+}
+
+.attraction-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.attraction-card h3,
+.attraction-card p {
+    padding: 10px;
+}
+
+.learn-more-btn {
+    margin: 10px;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 8px;
+    background: #003366;
+    color: white;
+    cursor: pointer;
+}
+
+/* Extra information shown when
+   Learn More button is clicked */
+.more-info {
+    margin-top: 15px;
+    padding: 15px;
+    background: #eef6ff;
+    border-left: 5px solid #003366;
+    border-radius: 10px;
+    animation: fadeIn .5s;
+}
+
+.more-info h4 {
+
+    margin-top: 12px;
+
+    color: #003366;
+}
+
+.more-info ul {
+
+    padding-left: 20px;
+}
+
+.more-info li {
+
+    margin: 6px 0;
+}
+
+/* BACKGROUND MUSIC */
+/* Floating music button that is always
+   accessible during browsing */
+#musicBtn {
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+
+    padding: 10px 18px;
+
+    border: none;
+    border-radius: 30px;
+
+    background: #003366;
+    color: white;
+
+    cursor: pointer;
+    z-index: 999;
+}
+
+#musicBtn:hover {
+    background: #0055aa;
+}
+
+/* QUIZ */
+/* Centre quiz section and prevent
+   questions from becoming too wide */
+#quiz-page {
+    max-width: 900px;
+    margin: auto;
+    text-align: center;
+}
+
+#quiz-page p {
+    margin: 20px 0;
+}
+
+/* Each question appears inside
+   its own card for readability */
+.question {
+    background: white;
+    padding: 20px;
+    margin: 25px 0;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+    text-align: left;
+}
+
+.question h3 {
+    margin-bottom: 15px;
+}
+
+.question label {
+    display: block;
+    margin: 12px 0;
+    cursor: pointer;
+}
+
+.question input {
+    margin-right: 10px;
+}
+
+#submitQuiz,
+#resetQuiz {
+    margin: 20px 10px;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#submitQuiz {
+    background: #003366;
+    color: white;
+}
+
+#submitQuiz:hover {
+    background: #0055aa;
+}
+
+/* Result shown after JavaScript marks answers */
+#resetQuiz {
+    background: #cccccc;
+}
+
+#resetQuiz:hover {
+
+    background: #aaaaaa;
+}
+
+#quiz-result {
+
+    margin-top: 25px;
+
+    font-size: 1.4rem;
+
+    font-weight: bold;
+
+    color: #003366;
+}
+
+/* GAME */
+/* Start button for beginning a new game */
+#startGameBtn {
+
+    background: #FFD700;
+    color: #8B0000;
+
+    font-weight: bold;
+
+    border: none;
+
+    padding: 10px 22px;
+
+    border-radius: 30px;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+
+}
+
+#startGameBtn:hover {
+
+    background: white;
+
+    transform: scale(1.05);
+
+}
+
+.templeRoof {
+
+    text-align: center;
+
+    font-size: 28px;
+
+    margin-bottom: 10px;
+
+}
+
+/* GAME INSTRUCTIONS */
+/* Decorative instruction panel explaining
+   game controls before the player starts */
+.game-instructions {
+
+    max-width: 800px;
+    margin: 20px auto;
+
+    background: #fff8e6;
+
+    border: 3px solid #b22222;
+
+    border-radius: 15px;
+
+    padding: 20px;
+
+    text-align: center;
+
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+
+}
+
+.game-instructions h3 {
+
+    color: #8B0000;
+
+    margin-bottom: 10px;
+
+    font-size: 28px;
+
+}
+
+.game-instructions p {
+
+    margin: 10px 0;
+
+    font-size: 17px;
+
+}
+
+.instruction-items {
+
+    display: flex;
+
+    justify-content: center;
+
+    gap: 15px;
+
+    flex-wrap: wrap;
+
+    margin: 20px 0;
+
+}
+
+.instruction-card {
+
+    width: 150px;
+
+    padding: 15px;
+
+    border-radius: 12px;
+
+    font-size: 18px;
+
+    font-weight: bold;
+
+}
+
+.good {
+
+    background: #d8ffd8;
+
+    border: 2px solid green;
+
+}
+
+.bad {
+
+    background: #ffd6d6;
+
+    border: 2px solid darkred;
+
+}
+
+.controls {
+
+    margin-top: 15px;
+
+    font-weight: bold;
+
+    color: #003366;
+
+}
+
+/* GAME HUD */
+/* Game Heads-Up Display.
+   Shows score and remaining time */
+#gameHUD {
+
+    position: absolute;
+
+    top: 10px;
+    left: 10px;
+    right: 10px;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    padding: 12px 20px;
+
+    background: linear-gradient(to right, #8B0000, #B22222);
+
+    border-bottom: 4px solid #FFD700;
+
+    align-items: center;
+
+    z-index: 10;
+
+}
+
+/* Main game area.
+   Overflow hidden prevents objects
+   from appearing outside the game boundary */
+#gameArea {
+
+    width: 95%;
+
+    max-width: 800px;
+
+    height: 500px;
+
+    margin: auto;
+
+    position: relative;
+
+    overflow: hidden;
+
+}
+
+/* CSS SPRITES */
+/* All food objects share one sprite sheet.
+   Different background positions display
+   different images from the same file,
+   reducing HTTP requests and improving loading speed. */
+#bubbleTea,
+#pineappleCake,
+#beefNoodles,
+#bomb{
+    position:absolute;
+
+    width: 130px;
+    height:140px;
+
+    background-image:url("images/foods.png");
+    background-repeat:no-repeat;
+
+    /* Whole sprite sheet size */
+    background-size:612px 408px;
+
+    top:0;
+    left:200px;
+}
+
+/* Pineapple Cake */
+/* Display Pineapple Cake from the sprite sheet */
+#pineappleCake{
+    background-position:-15px -130px;
+}
+
+/* Bubble Tea */
+/* Display Bubble Tea from the sprite sheet */
+#bubbleTea{
+    background-position:-165px -120px;
+}
+
+/* Beef Noodles */
+/* Display Beef Noodles from the sprite sheet */
+#beefNoodles{
+    background-position: -305px -130px;
+}
+
+/* Bomb */
+/* Display Bomb from the sprite sheet */
+#bomb{
+    background-position:-470px -125px;
+}
+
+/* Player character controlled by keyboard
+   or mobile buttons */
+#yum {
+    position: absolute;
+    bottom: 10px;
+    left: 300px;
+    font-size: 50px;
+}
+
+#scoreText,
+#timerText {
+
+    color: #FFD700;
+
+    font-size: 22px;
+
+    font-weight: bold;
+
+}
+
+#leftBtn,
+#rightBtn {
+    touch-action: manipulation;
+    user-select: none;
+}
+
+/* Hidden on desktop.
+   Displayed only for mobile users */
+#mobileControls {
+
+    display: none;
+
+    justify-content: center;
+
+    gap: 30px;
+
+    margin-top: 20px;
+
+}
+
+/* Large circular buttons make tapping
+   easier on touch screens */
+#mobileControls button {
+
+    width: 80px;
+
+    height: 80px;
+
+    font-size: 35px;
+
+    border: none;
+
+    border-radius: 50%;
+
+    background: #003366;
+
+    color: white;
+}
+
+#mobileControls button:active {
+
+    transform: scale(0.9);
+
+}
+
+/* FOOTER*/
+/* Footer contains copyright and QR code
+   linking to the live GitHub Pages website */
+footer {
+    background: #003366;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+.qrcode img {
+    width: 120px;
+    margin-top: 10px;
+}
+
+/* ANIMATIONS */
+/* Smooth fade-in effect when changing pages */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Falling confetti animation shown
+   when player scores full marks */
+@keyframes confettiFall {
+
+    0% {
+        transform: translateY(-50px) rotate(0deg);
+        opacity: 1;
+    }
+
+    100% {
+        transform: translateY(600px) rotate(720deg);
+        opacity: 0;
+    }
+
+}
+
+/* Confetti elements are created dynamically
+   using JavaScript */
+.confetti {
+
+    position: fixed;
+
+    top: -40px;
+
+    font-size: 30px;
+
+    pointer-events: none;
+
+    z-index: 9999;
+
+    animation: confettiFall 3s linear forwards;
+
+}
+
+.page {
+    animation: fadeIn 0.8s ease;
+}
+
+/* RESPONSIVE */
+/* Mobile layout starts at 800px.
+   Navigation, game and content
+   are rearranged for smaller screens */
+@media(max-width:800px) {
+
+    nav ul {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .attraction-container {
+        grid-template-columns: 1fr;
+    }
+
+    .facts-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .qrcode {
+        display: none;
+    }
+
+    /*hamburger menu*/
+    /* Show hamburger menu only on mobile */
+    #ham-menu {
+        display: block;
+        margin-left: auto;
+    }
+
+    nav ul li {
+        display: block;
+    }
+
+    nav ul {
+        display: none;
+    }
+
+    .history-card {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .history-card img {
+        width: 100%;
+        height: auto;
+    }
+
+    #game-page h2 {
+        font-size: 28px;
+    }
+
+    .game-instructions h3 {
+        font-size: 22px;
+    }
+
+    .game-instructions {
+        margin: 15px auto;
+    }
+
+    /* Reduce game size so it fits
+   comfortably on mobile devices */
+    #gameArea {
+        margin-top: 15px;
+    }
+
+    #scoreText,
+    #timerText {
+        font-size: 16px;
+    }
+
+    #gameHUD {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+        padding: 10px;
+    }
+
+    .instruction-card {
+        width: 120px;
+        font-size: 15px;
+        padding: 10px;
+    }
+
+    #yum {
+        font-size: 36px;
+    }
+
+    #bubbleTea,
+    #pineappleCake,
+    #beefNoodles,
+    #bomb {
+
+        font-size: 28px;
+
+    }
+
+    #gameArea {
+
+        width: 100%;
+
+        max-width: 350px;
+
+        height: 350px;
+
+    }
+
+    #startGameBtn {
+        padding: 10px 18px;
+        font-size: 16px;
+    }
+
+    #mobileControls {
+
+        display: flex;
+
+    }
+}
+
+
+/* DARK MODE */
+/* Dark mode colours are toggled
+   by JavaScript when the moon button is clicked */
+.darkMode {
+    background: #222;
+    color: white;
+}
+
+.darkMode .fact-card,
+.darkMode .history-card,
+.darkMode .history-info,
+.darkMode .attraction-card,
+.darkMode .question {
+    background: #333;
+    color: white;
+    border-left: 5px solid #66b3ff;
+}
+
+.darkMode .game-instructions {
+    background: #fff8e6;
+    color: #333;
+}
+
+.darkMode nav button,
+.darkMode .learn-more-btn,
+.darkMode #submitQuiz,
+.darkMode #resetQuiz,
+.darkMode .history-btn,
+.darkMode #startGameBtn {
+    background: #555;
+    color: white;
+}
+
+.darkMode header {
+    background: #111;
+}
+
+.darkMode .history-text h3 {
+    color: #66b3ff;
+}
+
+/* Attraction popup in Dark Mode */
+.darkMode .more-info {
+    background: #444;
+    color: white;
+    border-left: 5px solid #66b3ff;
+}
+
+.darkMode .more-info h4 {
+    color: #66b3ff;
+}
+
+.darkMode .more-info li,
+.darkMode .more-info p,
+.darkMode .more-info strong {
+    color: white;
+}
+
+.darkMode footer {
+    background: #111;
+}
